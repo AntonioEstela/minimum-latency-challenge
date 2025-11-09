@@ -54,7 +54,7 @@ public class MinimumLatency {
     serverThread.start();
     Thread.currentThread().setPriority(Thread.MAX_PRIORITY);
 
-    warmup(1_000);
+    warmup();
 
     for (int i = 1; i <= sampleCount; i++) {
       long t1 = System.nanoTime();
@@ -74,11 +74,9 @@ public class MinimumLatency {
 
   /**
    * Fase breve de calentamiento para estabilizar JIT y cachés antes de medir.
-   *
-   * @param iterations número de iteraciones de calentamiento
    */
-  private static void warmup(int iterations) {
-    for (int i = 1; i <= iterations; i++) {
+  private static void warmup() {
+    for (int i = 1; i <= 1000; i++) {
       requestSequence.lazySet(i);
       while (responseSequence.get() != i) {
         Thread.onSpinWait();
