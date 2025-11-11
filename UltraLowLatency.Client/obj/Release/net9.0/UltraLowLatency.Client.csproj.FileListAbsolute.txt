@@ -1,0 +1,14 @@
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.AssemblyInfoInputs.cache
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.AssemblyInfo.cs
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.csproj.CoreCompileInputs.cache
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\bin\Release\net9.0\UltraLowLatency.Client.exe
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\bin\Release\net9.0\UltraLowLatency.Client.deps.json
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\bin\Release\net9.0\UltraLowLatency.Client.runtimeconfig.json
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\bin\Release\net9.0\UltraLowLatency.Client.dll
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\bin\Release\net9.0\UltraLowLatency.Client.pdb
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.dll
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\refint\UltraLowLatency.Client.dll
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.pdb
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\UltraLowLatency.Client.genruntimeconfig.cache
+C:\Users\Jhos_Hurtado\Desktop\Universidad\Modulo1\so-latency-challenge\UltraLowLatency.Client\obj\Release\net9.0\ref\UltraLowLatency.Client.dll

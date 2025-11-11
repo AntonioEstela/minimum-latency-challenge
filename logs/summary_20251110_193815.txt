@@ -1,0 +1,19 @@
+timestamp=2025-11-10T19:38:19.3505991-05:00
+host=CALJHOSXH
+os=Microsoft Windows 10.0.26200
+processor_count=12
+message_size_bytes=32
+iters_warmup=5000
+iters_measured=100000
+
+STATS (nanoseconds):
+min=24500
+p50=29700
+p90=39900
+p95=50000
+p99=109400
+max=1215500
+mean=34422
+
+NOTE: 1,000 ns = 1 µs; 1,000,000 ns = 1 ms
+Goal: < 1 ms (1,000,000 ns)

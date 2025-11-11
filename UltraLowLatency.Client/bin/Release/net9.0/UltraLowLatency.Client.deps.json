@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "UltraLowLatency.Client/1.0.0": {
+        "runtime": {
+          "UltraLowLatency.Client.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UltraLowLatency.Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
